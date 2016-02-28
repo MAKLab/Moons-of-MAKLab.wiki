@@ -1,0 +1,54 @@
+# What do we have?
+
+## Electronics
+* Raspberry Pi (at least 6) (ML)
+* Arduino UNO (at least 6) (ML)
+* ESP8266 modules (at least 6) (MC)
+
+## Robot Bases
+(a robot base is a motorised toy/chassis/kit which can (perhaps with some modification) accept a Raspberry Pi based controller)
+* Tank/tracked base
+  * [Heng Long 1:16th Bulldog](http://letsmakerobots.com/node/37311) (MC)
+  * [Maplin ATR all terrain kit](http://www.maplin.co.uk/p/atr-all-terrain-robot-3-in-1-electronic-kit-n12dp) (MC)
+* Wheeled base
+  * [Lynxmotion 4x4 base](http://letsmakerobots.com/node/35360) (MC)
+  * [Smaller Lynxmotion 4x4 base](https://www.flickr.com/photos/nand/8434170666/in/album-72157632661117960/) (BT)
+  * [Bigtrak Jr](http://www.bigtrakxtr.co.uk/bigtrakjr) (MC)
+* Leg/walking base
+  * [Lynxmotion Biped BRAT](http://www.robotshop.com/en/lynxmotion-biped-brat-botboarduino-ps2-bratccu.html) (MC)
+
+
+## Controllers
+* Analog joystick (ML)
+* USB analog joystick (MC)
+* PS/2 number pad in stainless steel (ML)
+* kit for making an arcade cabinet (BT)
+
+## Screens/Monitors/Displays
+* HDMI monitors (3 off, only available on the day) (ML)
+* [HDMIPi](http://hdmipi.com/photos/) with stands (9" HD monitor with a built-in Raspberry Pi, runs off 5V 1.2A micro-USB) (3 off ML, 1 off MC)
+* An array of 7-seg LEDs (from an old cash register), could be controlled by Arduino and used as a timer or score counter. (ML)
+
+# What do we need?
+
+## Equipment
+* Dance Mats (DDR) - possible sources?
+* Arcade Cabinet - (AR) making one to (BT) specifications, (AT) to design the graphics
+* Big Trak (Original size) - to be adapted to raspberry pi driven
+* More Screens!
+
+## Materials
+* Obstacles & props
+
+## What work needs done
+* See [1D Robots](https://github.com/MAKLab/1DRobots)
+* See [Raspberry Pi based robot](https://github.com/MAKLab/MoonsRover1)
+* Controller plans
+
+# Key to abbreviations
+Using these to identify contributors in the lists above
+* AR - Alan
+* AT - Andrew
+* BT - Blair
+* MC - Mark
+* ML - MAKLab
