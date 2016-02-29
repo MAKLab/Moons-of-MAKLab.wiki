@@ -14,8 +14,16 @@
   * [Lynxmotion 4x4 base](http://letsmakerobots.com/node/35360) (MC)
   * [Smaller Lynxmotion 4x4 base](https://www.flickr.com/photos/nand/8434170666/in/album-72157632661117960/) (BT)
   * [Bigtrak Jr](http://www.bigtrakxtr.co.uk/bigtrakjr) (MC)
+  * two-wheel base - 2 off (MC)
+  * [Mechanum wheel testbed/Rover 5](http://letsmakerobots.com/node/35872) (only really works on carpets) (MC)
 * Leg/walking base
   * [Lynxmotion Biped BRAT](http://www.robotshop.com/en/lynxmotion-biped-brat-botboarduino-ps2-bratccu.html) (MC)
+  * (technically wheeled) [Clone of stEve - robot kits for Arduino workshops](http://letsmakerobots.com/node/43913)
+* Arms
+  * Kit arm (MC)
+  * Lynxmotion arms (1 off complete, 1 off missing a few servos) (MC)
+* Quadcopter
+  * Racing quadcopter (ES)
 
 
 ## Controllers
@@ -28,6 +36,12 @@
 * HDMI monitors (3 off, only available on the day) (ML)
 * [HDMIPi](http://hdmipi.com/photos/) with stands (9" HD monitor with a built-in Raspberry Pi, runs off 5V 1.2A micro-USB) (3 off ML, 1 off MC)
 * An array of 7-seg LEDs (from an old cash register), could be controlled by Arduino and used as a timer or score counter. (ML)
+* POV Helmet (composite input) (ES)
+* RC monitor (composite input) (ES)
+
+## Misc
+* LiPo charger (MC)
+* LiPo batteries (MC)
 
 # What do we need?
 
@@ -36,6 +50,8 @@
 * Arcade Cabinet - (AR) making one to (BT) specifications, (AT) to design the graphics
 * Big Trak (Original size) - to be adapted to raspberry pi driven
 * More Screens!
+* LiPo batteries, 2S preferably, to power the robots
+* LiPo charger, for use on the day
 
 ## Materials
 * Obstacles & props
@@ -50,5 +66,6 @@ Using these to identify contributors in the lists above
 * AR - Alan
 * AT - Andrew
 * BT - Blair
+* ES - Euan
 * MC - Mark
 * ML - MAKLab
