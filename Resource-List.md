@@ -42,7 +42,11 @@
 ## Misc
 * LiPo charger (MC)
 * LiPo batteries (MC)
-
+* iMax B6 Lipo (and other batterys) charger (BT)
+* LiPo batteries 
+  * 2x ZIPPY Compact 1500mAh 3S 25C XT (BT)
+  * 1x Floureon 5000mah 2S 30C (BT)
+   
 # What do we need?
 
 ## Equipment
