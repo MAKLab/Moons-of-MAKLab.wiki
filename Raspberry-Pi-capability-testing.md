@@ -27,3 +27,25 @@ with picamera.PiCamera() as camera:
         connection.close()
         server_socket.close()
 </code></pre>
+
+# Serial connection
+I tried a combination of this [guide](http://www.instructables.com/id/Read-and-write-from-serial-port-with-Raspberry-Pi/) and this [guide](http://www.elinux.org/RPi_Serial_Connection#Connections_and_signal_levels).
+In brief...
+
+Disable access to the login shell over serial:
+* `sud raspi-config`
+* Advanced Options
+* Serial
+* No
+* Ok
+* Finish
+* Restart
+
+`dmesg | grep tty` should tell you the serial port. It should be `/dev/ttyAMA0`
+
+You will probably need to add yourself to the group allowed to access the serial port:
+
+`sudo usermod -a -G dialout username`
+
+
+... I think something happened using screen and minicom.
