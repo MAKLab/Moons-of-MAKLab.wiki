@@ -4,6 +4,7 @@
 * Raspberry Pi (at least 6) (ML)
 * Arduino UNO (at least 6) (ML)
 * ESP8266 modules (at least 6) (MC)
+* [Arduino Esplora](https://www.adafruit.com/products/1348) (could be used as a controller) (ML)
 
 ## Robot Bases
 (a robot base is a motorised toy/chassis/kit which can (perhaps with some modification) accept a Raspberry Pi based controller)
@@ -31,6 +32,7 @@
 * USB analog joystick (MC)
 * PS/2 number pad in stainless steel (ML)
 * kit for making an arcade cabinet (BT)
+* Space Navigator 3D Mouse (MC)
 
 ## Screens/Monitors/Displays
 * HDMI monitors (3 off, only available on the day) (ML)
@@ -39,13 +41,16 @@
 * POV Helmet (composite input) (ES)
 * RC monitor (composite input) (ES)
 
-## Misc
-* LiPo charger (MC)
-* LiPo batteries (MC)
-* iMax B6 Lipo (and other batterys) charger (BT)
-* LiPo batteries 
+## Batteries & Chargers
+* LiPo chargers
+  * iMax B6 Lipo (and other batteries) charger (BT)
+  * [Turnigy Accucell 6](http://www.hobbyking.co.uk/hobbyking/store/__7028__Turnigy_Accucel_6_50W_6A_Balancer_Charger_w_Accessories.html) LiPo (& NiMh/NiCd/Lead Acid) charger (MC)
+* LiPo battery packs
   * 2x ZIPPY Compact 1500mAh 3S 25C XT (BT)
   * 1x Floureon 5000mah 2S 30C (BT)
+  * 2x Floureon 1000mah 2S 20C (MC)
+* 5IVE NX82 Twin Delta Peak Charger (Ni-Cd/Ni-MH 2x 6-8 Cells) (MC)
+* 3x NiMh 7.2V 3800mAh (MC)
    
 # What do we need?
 
