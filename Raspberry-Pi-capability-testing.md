@@ -51,6 +51,7 @@ You will probably need to add yourself to the group allowed to access the serial
 ... I think something happened using screen and minicom.
 
 ***
+# Build Log
 ## 1st Test Complete 04/03/16
 After a couple of technical issues, we managed to get the rover both to take instructions from the Raspberry Pi's hardware serial port, but also to send a video stream that we watched via vlc on a computer on the same network.
 
