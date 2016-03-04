@@ -10,11 +10,11 @@ As of 02/03/16  The rover has two sets of commands that can be fed to it.  Move 
 
 ### To move the motors the instruction is:
 
-MAF200,
+MLF200,
 
 The M tells the arduino to move a motor
-The A tells it that it is motor A we wish to move (choices A or B)
-The F indicates direction (choices F or R)
+The L tells it that it is the left motor we wish to move (choices L or R)
+The F indicates direction (choices F or B)
 The 200 is the speed for the motor (choices 0-255)
 The comma indicates the end of the instruction.  It will work without, but then you are waiting for the serial to timeout, so please remember it
 
