@@ -10,7 +10,7 @@ As of 02/03/16  The rover has two sets of commands that can be fed to it.  Move 
 
 ### To move the motors the instruction is:
 
-MLF200,
+**MLF200,**
 
 * The M tells the arduino to move a motor.
 * The L tells it that it is the left motor we wish to move (choices L or R)
@@ -20,7 +20,7 @@ MLF200,
 
 ### To Move the Servos:
 
-SP90,
+**SP90,**
 
 * The S tells the Arduino to set a servo position
 * The P tells it which, (P = Pan, T = Tilt)
