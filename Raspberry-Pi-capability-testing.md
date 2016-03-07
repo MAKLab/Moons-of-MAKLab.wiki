@@ -28,6 +28,10 @@ with picamera.PiCamera() as camera:
         server_socket.close()
 </code></pre>
 
+To get the camera to show up as '/dev/video0' run the following command:
+
+'sudo modprobe bcm2835-v4l2'
+
 # Serial connection
 I tried a combination of this [guide](http://www.instructables.com/id/Read-and-write-from-serial-port-with-Raspberry-Pi/) and this [guide](http://www.elinux.org/RPi_Serial_Connection#Connections_and_signal_levels).
 In brief...
