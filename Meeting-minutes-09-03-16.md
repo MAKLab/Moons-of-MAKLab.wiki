@@ -18,6 +18,12 @@
 * VNC as fallback/debugging tool
   * only works if you have a UI
 * VPN as fallback/debugging tool
+* Come up with a set of instructions to send over JSON
+  * Control motors (i.e. Drive Forward for 5, Turn Left for 15deg)
+  * Camera control (i.e. tilt up, turn left, camera on/off, headlights on)
+  * Accessory control (i.e. fire the laser PEW PEW)
+  * Instructions to reset position (which would flash a light or make a noise for someone at the other end to manually intervene with the robot)
+
 * Game Brief
   * interface
   * instruction list
