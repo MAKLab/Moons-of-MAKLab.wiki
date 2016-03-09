@@ -23,6 +23,7 @@
   * Camera control (i.e. tilt up, turn left, camera on/off, headlights on)
   * Accessory control (i.e. fire the laser PEW PEW)
   * Instructions to reset position (which would flash a light or make a noise for someone at the other end to manually intervene with the robot)
+* Figure out Port Forwarding, getting IP address etc
 
 * Game Brief
   * interface
