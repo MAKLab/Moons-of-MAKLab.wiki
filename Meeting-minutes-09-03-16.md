@@ -11,7 +11,7 @@
 
 
 # To Do
-* RaspPi/python - Have a way of turning JSON file and sending instructions to Arduino
+* RaspPi/python - Have a way of turning [JSON file](http://json.org/) and sending instructions to Arduino
 * RaspPi - Video Stream
 * Receive JSON file
 * Controller which sends JSON file to and reads video from robot
