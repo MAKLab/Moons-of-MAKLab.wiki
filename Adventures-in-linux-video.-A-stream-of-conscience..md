@@ -14,9 +14,9 @@ Kieran
 ***
 
 Euans ... Don’t really what to build apps they never build (at least I dont have much luck), so lets stay away from  mjpg-streamer. If we can. 
-
+https://wiki.videolan.org/Documentation:Modules/v4l2/
 Run vlc. Its there lets install.
-Lets stream.
+Lets stream. 
 Type in vlc –vvv et more info. Talks about broken chains –Do we need to the hardware store?
 Does not work. 
 
