@@ -69,6 +69,7 @@ The following example downloads a single file from internet and stores in the cu
 What is our current directory. 
 Pwd - /home/pi??? Should be plenty.
 
+http://www.cyberciti.biz/faq/check-free-space/
 df /home/pi
 
 output …..
