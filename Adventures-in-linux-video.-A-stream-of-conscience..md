@@ -119,3 +119,19 @@ Lets open another instance of vlc. http://localhost:8080/
 We are streaming! Admittedly from one instance of vlc to another on ubuntu, not a pi
 
 Next up the pi
+
+installed vlc on pi. install h264 its tere.
+
+run vlc on the command line wit cvlc.
+cvlc v4l2:///dev/video0 --sout "#transcode{vcodec=h264,vb=800,scale=Auto,acodec=none}:http{mux=ts,dst=:8080}"
+
+We are having to convert raw data to mpg this is likely to be heavy on the processor.
+
+On the receiving end we get. 
+[0x96aa438] main stream error: cannot pre fill buffer. 
+
+Try ogg.
+
+ cvlc v4l2:///dev/video0 --sout "#transcode{vcodec=theo,vb=800,scale=Auto,acodec=none}:http{mux=ogg,dst=:8080}"
+It works! all be it painfully slow. Lets see how we get on wit a better pi. 
+
