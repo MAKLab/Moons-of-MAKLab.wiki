@@ -26,7 +26,7 @@ camera.vflip = False
 6. Run the example:
     `python app.py`
 
-7. If you are working on your Pi, open a browser at `192.168.0.1:5000`, otherwise browse to your Pi's IP address, port 5000.
+7. If you are working on your Pi, open a browser at `127.0.0.1:5000`, otherwise browse to your Pi's IP address, port 5000.
 
 Notes
 =====
