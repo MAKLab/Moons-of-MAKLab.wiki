@@ -31,4 +31,4 @@ camera.vflip = True
 Notes
 =====
 - This seems to work really well over both my internal network (wired) and also over 3G from my mobile. However, I was using a Raspberry Pi 3.
-- It is limited to a single connection at a time, and this connection is only closed if it is shut down by the browser. So killing the example with <kbd>Ctrl</kbd>+<kbd>C</kbd> doesn't stop the camera or stream, and trying to run the script again fails.
+- <s>It is limited to a single connection at a time</s>, and this connection is only closed if it is shut down by the browser. So killing the example with <kbd>Ctrl</kbd>+<kbd>C</kbd> doesn't stop the camera or stream, and trying to run the script again fails.
