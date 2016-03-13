@@ -17,6 +17,8 @@ Euans ... Don’t really what to build apps they never build (at least I dont ha
 https://wiki.videolan.org/Documentation:Modules/v4l2/
 Run vlc. Its there lets install.
 Lets stream. 
+cvlc to run on command prompt.
+https://wiki.videolan.org/Documentation:Streaming_HowTo/Command_Line_Examples/#Transcoding
 Type in vlc –vvv et more info. Talks about broken chains –Do we need to the hardware store?
 Does not work. 
 
@@ -86,8 +88,8 @@ Step 3 worked
 Step 4 worked
 Step 5 ….the build... only one error “make: svnversion: Command not found” lets carry on
 Step 6 worked
-Step 7 need a cammera ..Seems to work lets spend some money on a camera!
-Going to need a pi cammera. –  Raspistill is it really going to be that fast?
+Step 7 need a camera ..Seems to work lets spend some money on a camera!
+Going to need a pi camera. –  Raspistill is it really going to be that fast?
 
 ***
 
