@@ -19,9 +19,9 @@ Installation instructions
 
     `from camera_pi import Camera`
 5. Modify `camera_pi.py` to give us a bigger image that is the correct orientation. Change lines 31 - 33 to the following:
-    <pre><code>camera.resolution = (320, 240)
-camera.hflip = True
-camera.vflip = True
+    <pre><code>camera.resolution = (640,480)
+camera.hflip = False
+camera.vflip = False
     </code></pre>
 6. Run the example:
     `python app.py`
