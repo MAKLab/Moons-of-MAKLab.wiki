@@ -1,7 +1,13 @@
 # What do we have?
 
 ## Electronics
-* Raspberry Pi (at least 6) (ML)
+* Raspberry Pi
+  * Raspberry Pi 3 B (BT, ES, MC)
+  * Raspberry Pi 2 B (ML)
+  * Raspberry Pi B+ (MC)
+  * Raspberry Pi B 256Mb (6 off ML)
+* Raspberry Pi Camera Module (BT, MC, ML)
+  * Noir (ES)
 * Arduino UNO (at least 6) (ML)
 * ESP8266 modules (at least 6) (MC)
 * [Arduino Esplora](https://www.adafruit.com/products/1348) (could be used as a controller) (ML)
@@ -11,6 +17,7 @@
 * Tank/tracked base
   * [Heng Long 1:16th Bulldog](http://letsmakerobots.com/node/37311) (MC)
   * [Maplin ATR all terrain kit](http://www.maplin.co.uk/p/atr-all-terrain-robot-3-in-1-electronic-kit-n12dp) (MC)
+  * [Spykee](https://en.wikipedia.org/wiki/Spykee) (ES)
 * Wheeled base
   * [Lynxmotion 4x4 base](http://letsmakerobots.com/node/35360) (MC)
   * [Smaller Lynxmotion 4x4 base](https://www.flickr.com/photos/nand/8434170666/in/album-72157632661117960/) (BT)
@@ -33,6 +40,8 @@
 * PS/2 number pad in stainless steel (ML)
 * kit for making an arcade cabinet (BT)
 * Space Navigator 3D Mouse (MC)
+* Dance Mat (DDR) for PS1/PS2 (ES)
+* PS1 controller and PS controller to USB adapter (MC)
 
 ## Screens/Monitors/Displays
 * HDMI monitors (3 off, only available on the day) (ML)
@@ -48,6 +57,7 @@
 * LiPo battery packs
   * 2x ZIPPY Compact 1500mAh 3S 25C XT (BT)
   * 1x Floureon 5000mah 2S 30C (BT)
+  * 2x Floureon 5000mah 2S 30C (MC)
   * 2x Floureon 1000mah 2S 20C (MC)
 * 5IVE NX82 Twin Delta Peak Charger (Ni-Cd/Ni-MH 2x 6-8 Cells) (MC)
 * 3x NiMh 7.2V 3800mAh (MC)
@@ -55,7 +65,6 @@
 # What do we need?
 
 ## Equipment
-* Dance Mats (DDR) - possible sources?
 * Arcade Cabinet - (AR) making one to (BT) specifications, (AT) to design the graphics
 * Big Trak (Original size) - to be adapted to raspberry pi driven
 * More Screens!
