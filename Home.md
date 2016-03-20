@@ -23,5 +23,5 @@ Also see [Resource List](https://github.com/MAKLab/Moons-of-MAKLab/wiki/Resource
 Thoughts on the layout, obstacles, how the game is played etc. can be found under [Course Brief](https://github.com/MAKLab/Moons-of-MAKLab/wiki/Course-Brief)
 
 ## Meeting Minutes/Notes
-* [https://github.com/MAKLab/Moons-of-MAKLab/blob/master/FirstMeetingNotes24-02-16.pdf](First Meeting) (PDF)
-* [https://github.com/MAKLab/Moons-of-MAKLab/wiki/Meeting-minutes-09-03-16](Third Meeting)
+* [First Meeting](https://github.com/MAKLab/Moons-of-MAKLab/blob/master/FirstMeetingNotes24-02-16.pdf) (PDF)
+* [Third Meeting](https://github.com/MAKLab/Moons-of-MAKLab/wiki/Meeting-minutes-09-03-16)
