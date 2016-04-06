@@ -22,3 +22,31 @@
   * [BEC](http://www.hobbyking.co.uk/hobbyking/store/__767__766__SBEC_UBEC_Regulator-SBEC_UBEC.html) ([What is a BEC](http://www.rcpowers.com/community/threads/info-whats-a-bec-and-why-its-required.1818/))
 
 NB Links provided are indicative only may not represent best price/supplier.
+
+## Setting up a virgin Raspberry Pi 3 for use as a MoonsRover1
+
+`sudo raspi-config` and expand file system, enable camera, disable serial terminal
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+`sudo apt-get install git python-pip python-picamera`
+
+`sudo pip flask`
+
+`git clone https://github.com/MAKLab/MoonsRover1.git`
+
+To disable onboard Pi3 Bluetooth and restore UART0/ttyAMA0 over GPIOs 14 & 15 modify:
+
+`sudo nano /boot/config.txt`
+
+Add to the end of the file
+
+`dtoverlay=pi3-disable-bt`
+
+We also need to run to stop BT modem trying to use UART
+
+`sudo systemctl disable hciuart`
+
+reboot Pi (`sudo shutdown -r now`)
