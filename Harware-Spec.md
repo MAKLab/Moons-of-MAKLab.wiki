@@ -33,7 +33,7 @@ NB Links provided are indicative only may not represent best price/supplier.
 
 `sudo apt-get install git python-pip python-picamera`
 
-`sudo pip flask`
+`sudo pip flask flask-cors pyserial`
 
 `git clone https://github.com/MAKLab/MoonsRover1.git`
 
